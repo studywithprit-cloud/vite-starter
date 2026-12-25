@@ -1,34 +1,7 @@
-# Vite Starter Workspace
+# Release checklist
 
-A small React development workspace for checking the Vite toolchain and hot reload.
+A React and Vite starter with a working release review checklist. Mark five manual checks for one project, reload to resume, and reset before starting another. Undo is available until the next edit or reload.
 
-**React · Vite**
+Use Node 22.12 or newer. Run npm ci, npm run dev, npm run lint and npm run build. Test with storage blocked to verify the session-only warning.
 
-## How it works
-
-The entry module mounts `src/App.jsx`. The bundled screen contains Vite starter content.
-
-## Run locally
-
-Use Node.js 22 and npm from the repository root. Open the local URL printed by the development server.
-
-```powershell
-npm ci
-npm run dev
-```
-
-## What to check
-
-Change a heading in `src/App.jsx` and check that the browser updates without a manual reload.
-
-## Verification
-
-Run from the project root.
-
-```powershell
-npm run build
-```
-
-## Scope and limitations
-
-This folder does not contain the functioning focus timer. That implementation is maintained separately with its Express API.
+The checklist stores five flags locally. It cannot inspect repositories, grant approvals or publish code.
