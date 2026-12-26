@@ -42,6 +42,13 @@ export default function App(){
       }}/>
       <span><b>{title}</b>{detail}</span>
     </label>)}
+    <details>
+      <summary>Export review notes</summary>
+      <p>Copy this Markdown into your project notes. No files are uploaded.</p>
+      <textarea aria-label="Markdown checklist" readOnly rows={10} style={{width:'100%',boxSizing:'border-box'}}
+        onFocus={event=>event.target.select()}
+        value={checks.map(([title],i)=>'- ['+(done[i]?'x':' ')+'] '+title).join('\n')} />
+    </details>
     <footer>
       {backup ? <button onClick={()=>{save(backup); setBackup(null)}}>Undo reset</button>
         : <button disabled={!count} onClick={()=>{setBackup(done);save(checks.map(()=>false))}}>Reset checklist</button>}
